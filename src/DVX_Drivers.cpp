@@ -367,14 +367,14 @@ int main(void) {
                 }
             }
 
-            std::cout << "History events: " << eventHistory.size()
-                    << " | Active features: " << currFeatures.size()
-                    << " | Lagged features: " << laggedFeatures
-                    << " | Max lag: " << maxLag / 1000.0 << " ms"
-                    << " | Oldest Ti age: " << (highestTimestamp - oldestTi) / 1000.0 << " ms"
-                    << " | Max window: " << maxWindowMs << " ms"
-                    << " | Initializing: " << initializingFeatures
-                    << std::endl;
+            // std::cout << "History events: " << eventHistory.size()
+            //         << " | Active features: " << currFeatures.size()
+            //         << " | Lagged features: " << laggedFeatures
+            //         << " | Max lag: " << maxLag / 1000.0 << " ms"
+            //         << " | Oldest Ti age: " << (highestTimestamp - oldestTi) / 1000.0 << " ms"
+            //         << " | Max window: " << maxWindowMs << " ms"
+            //         << " | Initializing: " << initializingFeatures
+            //         << std::endl;
 
 
                 //std::cout << "FeatureCollection returned: " << result << '\n';
