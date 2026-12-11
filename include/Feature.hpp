@@ -5,6 +5,8 @@
 #include <../include/WeightDist.hpp>
 #include <vector>
 #include <limits>
+#include <array>
+#include <algorithm>
 
 
 #define MAXDELT 50000

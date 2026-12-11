@@ -114,7 +114,12 @@ bool Feature::updateTimeWindow(double highestTimestamp){
 
         Ti = Ti + dti;
 
-        dti = std::min(newDti, static_cast<double>(MAXDELT));
+        constexpr double MINDELT = 1000.0;
+        dti = std::clamp(
+            newDti,
+            MINDELT,
+            static_cast<double>(MAXDELT)
+        );
 
         return true;
     }

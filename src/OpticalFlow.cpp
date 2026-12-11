@@ -73,14 +73,14 @@ int FeatureCollection(Feature& F, const EventGrid& grid, const std::vector<Event
             );
 
             F.setConverged(validUpdate && displacementChange <= FLOW_TOL_PX);
+            F.calculateCost();
 
             if (F.hasConverged()) {
                 F.saveReliableFlow();
-            }  // else {
-            //     F.restoreReliableFlow();
-            // }
-
-            F.calculateCost();
+            } else {
+                F.restoreReliableFlow();
+            }
+            
             F.updatePosition(F.getDti());
 
         } else {
